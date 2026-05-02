@@ -1,0 +1,317 @@
+/* Shop Page Specific Styles */
+
+:root {
+    --luxury-gold: #c5a059;
+    --soft-pink: #f9d3e5;
+    --dark-charcoal: #111111;
+    --premium-gray: #f5f5f5;
+}
+
+body {
+    font-family: 'IBM Plex Sans', sans-serif;
+    color: var(--dark-charcoal);
+    line-height: 1.6;
+}
+
+.shop-hero {
+    position: relative;
+    height: 85vh; /* Increased for cinematic feel */
+    overflow: hidden;
+    background: var(--premium-gray);
+}
+
+.shop-slides {
+    height: 100%;
+}
+
+.shop-slide {
+    height: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.shop-hero-image {
+    position: absolute;
+    inset: 0;
+    background-image: url('shop-hero-hanging.jpg');
+    background-size: cover;
+    background-position: center center;
+    opacity: 0.65; /* Lowered to reduce visual density */
+    animation: cinematicZoom 30s infinite alternate ease-in-out;
+    filter: brightness(0.7); /* Further reducing density */
+}
+
+@keyframes cinematicZoom {
+    from { transform: scale(1.05); } /* Start slightly bigger to avoid edges */
+    to { transform: scale(1.2); } /* Medium zoom level */
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, rgba(0,0,0,0) 0%, rgba(0,0,0,0.3) 100%),
+                linear-gradient(180deg, rgba(0,0,0,0.4) 0%, transparent 40%, rgba(0,0,0,0.5) 100%);
+    z-index: 1;
+}
+
+.shop-hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center; /* Centered as requested */
+    color: #fff;
+    max-width: 800px;
+    padding: 0 20px;
+    margin: 0 auto;
+    animation: fadeInUp 1.5s ease-out;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.shop-hero-title {
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 30px;
+    line-height: 1.1;
+    color: #fff;
+    text-shadow: 0 4px 30px rgba(0,0,0,0.3);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.shop-now-btn {
+    display: inline-block;
+    padding: 15px 45px;
+    border: none;
+    color: var(--dark-charcoal);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    background: var(--soft-pink);
+    box-shadow: 0 4px 15px rgba(223, 22, 85, 0.1);
+}
+
+.shop-now-btn:hover {
+    background: var(--hot-pink);
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(223, 22, 85, 0.3);
+}
+
+/* Hero Dots Positioning */
+/* Inheriting standardized dots from style.css */
+.shop-dots .dot.active {
+    background: var(--hot-pink);
+    transform: scale(1.3);
+    box-shadow: 0 0 15px rgba(223, 22, 85, 0.5);
+}
+
+/* Category Sections */
+.shop-section {
+    padding: 100px 0;
+    background: #fff;
+}
+
+.premium-heading {
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 500;
+    margin-bottom: 40px;
+    color: var(--dark-charcoal);
+    text-align: left;
+    letter-spacing: -0.5px;
+}
+
+.category-carousel-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.category-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: 30px;
+    width: 100%;
+    scrollbar-width: none;
+    padding: 10px 0;
+}
+
+.category-grid::-webkit-scrollbar {
+    display: none;
+}
+
+.category-card {
+    flex: 0 0 calc(25% - 22.5px);
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+}
+
+.category-img-container {
+    width: 100%;
+    aspect-ratio: 1;
+    overflow: hidden;
+    background: var(--premium-gray);
+    transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.category-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.category-card:hover .category-img-container img {
+    transform: scale(1.08);
+}
+
+.category-label-pill {
+    background: var(--soft-pink);
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px; /* Square-ish as per image */
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    color: var(--dark-charcoal);
+    transition: all 0.3s ease;
+    width: 100%; /* Spans across as per image */
+    box-shadow: 0 2px 8px rgba(249, 211, 229, 0.2);
+}
+
+.category-card:hover .category-label-pill {
+    background: #f7b9d7;
+    transform: scale(1.02);
+}
+
+/* Arrows */
+.carousel-arrow {
+    position: absolute;
+    top: 40%;
+    background: #fff;
+    border: 1px solid #eee;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.carousel-arrow:hover {
+    background: var(--soft-pink);
+    color: var(--dark-charcoal);
+    border-color: var(--soft-pink);
+}
+
+.carousel-arrow.prev { left: -25px; }
+.carousel-arrow.next { right: -25px; }
+
+/* Customize Banner Refinement */
+.customize-banner {
+    width: 100%;
+    height: 500px;
+    background-image: url('https://images.unsplash.com/photo-1600166898405-da9535204843?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 10%;
+    margin: 60px 0;
+}
+
+.customize-banner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0,0,0,0.4), transparent);
+}
+
+.customize-banner-content {
+    position: relative;
+    z-index: 2;
+    max-width: 500px;
+}
+
+.customize-title {
+    font-family: 'IBM Plex Sans', sans-serif;
+    font-size: 3rem;
+    color: #fff;
+    margin-bottom: 30px;
+    font-weight: 300;
+    line-height: 1.2;
+}
+
+.customize-btn {
+    display: inline-block;
+    padding: 15px 45px;
+    border: none;
+    background: var(--soft-pink);
+    color: var(--dark-charcoal);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 4px 15px rgba(223, 22, 85, 0.1);
+}
+
+.customize-btn:hover {
+    background: var(--hot-pink);
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(223, 22, 85, 0.3);
+}
+
+@media (max-width: 1024px) {
+    .category-card {
+        flex: 0 0 calc(50% - 15px);
+    }
+    .shop-hero-title {
+        font-size: 2.5rem;
+    }
+    .customize-title {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .category-card {
+        flex: 0 0 calc(100% - 10px);
+    }
+    .shop-hero-content {
+        left: 0;
+        padding: 0 20px;
+        text-align: center;
+    }
+    .shop-hero-image {
+        opacity: 0.9; /* Keep visible on mobile */
+    }
+    .carousel-arrow {
+        display: none;
+    }
+}

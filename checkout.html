@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Jaipur Rugs</title>
+    <meta name="description" content="Complete your Jaipur Rugs order with secure checkout.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+    <div class="announcement-bar">
+        <span>Get A Free <u>Visual Consultation</u></span>
+        <button class="close-btn" onclick="this.parentElement.remove()">&times;</button>
+    </div>
+
+    <header class="main-header">
+        <div class="header-nav">
+            <nav class="top-nav">
+                <a href="shop.html" class="active">SHOP</a>
+                <a href="style-page.html">STYLE</a>
+                <a href="designers.html">DESIGNERS</a>
+                <a href="services.html">SERVICES</a>
+                <a href="custom.html">CUSTOM</a>
+            </nav>
+        </div>
+        <div class="header-bottom">
+            <div class="logo"><a href="index.html"><h1>JAIPUR RUGS</h1></a></div>
+            <div class="search-container">
+                <input type="text" placeholder="Search for rugs, colors, sizes..." class="search-input">
+            </div>
+            <div class="user-actions">
+                <a href="#" class="icon icon-heart"></a>
+                <a href="cart.html" class="icon icon-bag"></a>
+                <a href="#" class="icon icon-user"></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Progress -->
+    <div class="checkout-progress">
+        <div class="container">
+            <div class="progress-steps">
+                <div class="step done">
+                    <div class="step-number">✓</div>
+                    <span class="step-label">Your Bag</span>
+                </div>
+                <div class="step-line active-line"></div>
+                <div class="step active">
+                    <div class="step-number">2</div>
+                    <span class="step-label">Checkout</span>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <span class="step-label">Confirmation</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="checkout-main">
+        <div class="container">
+            <div class="checkout-grid">
+
+                <!-- Left: Forms -->
+                <div class="cart-items-col">
+
+                    <!-- Contact -->
+                    <div class="form-section">
+                        <h2 class="checkout-section-title">Contact Information</h2>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name</label>
+                                <input type="text" class="co-input" placeholder="Arjun">
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name</label>
+                                <input type="text" class="co-input" placeholder="Mehta">
+                            </div>
+                        </div>
+                        <div class="form-row single">
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" class="co-input" placeholder="arjun@example.com">
+                            </div>
+                        </div>
+                        <div class="form-row single">
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" class="co-input" placeholder="+91 98765 43210">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shipping -->
+                    <div class="form-section">
+                        <h2 class="checkout-section-title">Shipping Address</h2>
+                        <div class="form-row single">
+                            <div class="form-group">
+                                <label>Address Line 1</label>
+                                <input type="text" class="co-input" placeholder="House No, Street Name">
+                            </div>
+                        </div>
+                        <div class="form-row single">
+                            <div class="form-group">
+                                <label>Address Line 2 (optional)</label>
+                                <input type="text" class="co-input" placeholder="Apartment, floor, area">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>City</label>
+                                <input type="text" class="co-input" placeholder="Mumbai">
+                            </div>
+                            <div class="form-group">
+                                <label>State</label>
+                                <select class="co-input co-select">
+                                    <option value="">Select State</option>
+                                    <option>Rajasthan</option>
+                                    <option>Maharashtra</option>
+                                    <option>Delhi</option>
+                                    <option>Karnataka</option>
+                                    <option>Tamil Nadu</option>
+                                    <option>Gujarat</option>
+                                    <option>Uttar Pradesh</option>
+                                    <option>West Bengal</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>PIN Code</label>
+                                <input type="text" class="co-input" placeholder="400001">
+                            </div>
+                            <div class="form-group">
+                                <label>Country</label>
+                                <select class="co-input co-select">
+                                    <option>India</option>
+                                    <option>USA</option>
+                                    <option>UAE</option>
+                                    <option>UK</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Shipping method -->
+                        <div class="shipping-methods">
+                            <h3 class="shipping-method-title">Shipping Method</h3>
+                            <label class="shipping-option selected" id="ship-std">
+                                <input type="radio" name="shipping" value="standard" checked onchange="selectShipping(this, 'ship-std')">
+                                <div class="ship-info">
+                                    <span class="ship-name">Standard Delivery</span>
+                                    <span class="ship-eta">7–10 Business Days</span>
+                                </div>
+                                <span class="ship-price free-tag">Free</span>
+                            </label>
+                            <label class="shipping-option" id="ship-exp">
+                                <input type="radio" name="shipping" value="express" onchange="selectShipping(this, 'ship-exp')">
+                                <div class="ship-info">
+                                    <span class="ship-name">Express Delivery</span>
+                                    <span class="ship-eta">3–5 Business Days</span>
+                                </div>
+                                <span class="ship-price">₹999</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Payment -->
+                    <div class="form-section">
+                        <h2 class="checkout-section-title">Payment</h2>
+                        <div class="payment-tabs">
+                            <button class="pay-tab active" id="tab-card" onclick="switchTab('card')">Credit / Debit Card</button>
+                            <button class="pay-tab" id="tab-upi" onclick="switchTab('upi')">UPI</button>
+                            <button class="pay-tab" id="tab-cod" onclick="switchTab('cod')">Cash on Delivery</button>
+                        </div>
+
+                        <!-- Card Panel -->
+                        <div class="pay-panel active" id="panel-card">
+                            <div class="form-row single">
+                                <div class="form-group">
+                                    <label>Card Number</label>
+                                    <input type="text" class="co-input" placeholder="4242 4242 4242 4242" maxlength="19" oninput="formatCard(this)">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Expiry</label>
+                                    <input type="text" class="co-input" placeholder="MM / YY" maxlength="7">
+                                </div>
+                                <div class="form-group">
+                                    <label>CVV</label>
+                                    <input type="password" class="co-input" placeholder="•••" maxlength="4">
+                                </div>
+                            </div>
+                            <div class="form-row single">
+                                <div class="form-group">
+                                    <label>Name on Card</label>
+                                    <input type="text" class="co-input" placeholder="Arjun Mehta">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- UPI Panel -->
+                        <div class="pay-panel" id="panel-upi">
+                            <div class="form-row single">
+                                <div class="form-group">
+                                    <label>UPI ID</label>
+                                    <input type="text" class="co-input" placeholder="yourname@upi">
+                                </div>
+                            </div>
+                            <p style="font-size:13px;color:#888;margin-top:10px;">You'll receive a payment request on your UPI app.</p>
+                        </div>
+
+                        <!-- COD Panel -->
+                        <div class="pay-panel" id="panel-cod">
+                            <div class="cod-info">
+                                <svg width="32" height="32" fill="none" stroke="#e6007e" stroke-width="1.5" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+                                <p>Pay cash at the time of delivery. No advance payment required.</p>
+                                <p class="cod-note">Available on orders below ₹2,00,000</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button class="btn-checkout" onclick="placeOrder()">PLACE ORDER →</button>
+                </div>
+
+                <!-- Right: Summary -->
+                <div class="order-summary-col">
+                    <div class="order-summary-card sticky-summary">
+                        <h3 class="summary-title">Order Summary</h3>
+                        <div class="mini-cart-item">
+                            <img src="collection-1.png" alt="Crimson Bloom">
+                            <div>
+                                <p class="mini-item-name">Crimson Bloom Rug</p>
+                                <p class="mini-item-meta">5×8 ft · Red · ×1</p>
+                            </div>
+                            <span>₹45,000</span>
+                        </div>
+                        <div class="mini-cart-item">
+                            <img src="collection-2.png" alt="Midnight Cobalt">
+                            <div>
+                                <p class="mini-item-name">Midnight Cobalt Rug</p>
+                                <p class="mini-item-meta">8 Round · Blue · ×1</p>
+                            </div>
+                            <span>₹78,000</span>
+                        </div>
+                        <div class="mini-cart-item">
+                            <img src="collection-3.png" alt="Natural Ivory">
+                            <div>
+                                <p class="mini-item-name">Natural Ivory Flatweave</p>
+                                <p class="mini-item-meta">4×6 ft · Natural · ×2</p>
+                            </div>
+                            <span>₹64,000</span>
+                        </div>
+
+                        <div class="summary-divider"></div>
+                        <div class="summary-row"><span>Subtotal</span><span>₹1,87,000</span></div>
+                        <div class="summary-row"><span>Shipping</span><span class="free-tag">Free</span></div>
+                        <div class="summary-row"><span>GST (5%)</span><span>₹9,350</span></div>
+                        <div class="summary-divider"></div>
+                        <div class="summary-total-row"><span>Total</span><span>₹1,96,350</span></div>
+
+                        <div class="trust-badges" style="margin-top:20px;">
+                            <div class="trust-badge">
+                                <svg width="16" height="16" fill="none" stroke="#888" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                                <span>256-bit SSL Secured</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer" style="margin-top:60px;">
+        <div class="copyright" style="text-align:center;padding:20px;font-size:13px;color:#888;border-top:1px solid #eaeaea;">
+            <p>©2026 jaipurrugs.com | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        function switchTab(tab) {
+            document.querySelectorAll('.pay-tab').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.pay-panel').forEach(p => p.classList.remove('active'));
+            document.getElementById('tab-' + tab).classList.add('active');
+            document.getElementById('panel-' + tab).classList.add('active');
+        }
+
+        function selectShipping(input, id) {
+            document.querySelectorAll('.shipping-option').forEach(o => o.classList.remove('selected'));
+            document.getElementById(id).classList.add('selected');
+        }
+
+        function formatCard(input) {
+            let value = input.value.replace(/\D/g, '').substring(0, 16);
+            input.value = value.replace(/(.{4})/g, '$1 ').trim();
+        }
+
+        function placeOrder() {
+            const btn = document.querySelector('.btn-checkout');
+            btn.textContent = 'Processing...';
+            btn.style.opacity = '0.7';
+            btn.style.pointerEvents = 'none';
+            setTimeout(() => { window.location.href = 'order-confirmation.html'; }, 1800);
+        }
+    </script>
+</body>
+</html>

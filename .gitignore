@@ -1,0 +1,32 @@
+# Dependencies & system files
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Large media files not needed for deploy
+*.mp4
+*.zip
+
+# IDE & tool directories
+.vscode/
+.idea/
+brain/
+extensions/
+antigravity/
+.gemini/
+
+# Temp directories
+designers_temp/
+services_temp/
+extracted_style_page/
+zipped_pdf_2/
+New Folder With Items/
+JaipUR RUGS/
+
+# Misc
+*.code-workspace
+argv.json
+shopppp.html
+index.html2
+designerspafge.pdf
+Jaipur rugs redesign 

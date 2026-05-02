@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Jaipur Rugs</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="services.css">
+</head>
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <span>Get A Free <u>Visual Consultation</u></span>
+        <button class="close-btn">&times;</button>
+    </div>
+
+    <!-- Main Header -->
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="header-nav">
+            <nav class="top-nav">
+                <a href="shop.html">SHOP</a>
+                <a href="style-page.html">STYLE</a>
+                <a href="designers.html">DESIGNERS</a>
+                <a href="services.html" class="active">SERVICES</a>
+                <a href="custom.html">CUSTOM</a>
+            </nav>
+        </div>
+        
+        <div class="header-bottom">
+            <div class="logo">
+                <a href="index.html"><h1>JAIPUR RUGS</h1></a>
+            </div>
+            <div class="search-container">
+                <input type="text" placeholder="Search" class="search-input">
+                <div class="search-icons">
+                    <span class="icon-camera"></span>
+                    <span class="icon-search"></span>
+                </div>
+            </div>
+            <div class="user-actions">
+                <a href="#" class="icon icon-heart"></a>
+                <a href="#" class="icon icon-bag"></a>
+                <a href="#" class="icon icon-user"></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="services-hero">
+        <video autoplay muted loop playsinline class="hero-video-bg">
+            <source src="3015514-hd_1920_1080_24fps.mp4" type="video/mp4">
+        </video>
+        <div class="hero-video-overlay"></div>
+        
+        <div class="slider-arrow prev">‹</div>
+        <div class="container hero-content text-left">
+            <a href="index.html" style="color: #dfb2c4; font-size: 11px; text-decoration: none; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 10px; display: inline-block; font-weight: 400; opacity: 0.9;">Home</a>
+            <p class="expert-tag">Handled by Experts who know carpets best</p>
+            <h1 class="hero-title">Professional Rug <br>Washing & Care</h1>
+            <div class="hero-buttons">
+                <a href="tel:+918000295928" class="btn-outline">CALL US</a>
+                <a href="mailto:shop@jaipurrugs.com" class="btn-outline">EMAIL US</a>
+            </div>
+        </div>
+        <div class="slider-arrow next">›</div>
+        <div class="pagination-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- Why Wash Your Rug -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title text-center">Why Wash Your Rug?</h2>
+            <div class="grid-4 service-benefits">
+                <div class="service-benefit-card text-center">
+                    <div class="card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1558383331-f520f2888351?auto=format&fit=crop&w=400&q=80" alt="Deep Cleaning">
+                        <div class="light-overlay"></div>
+                    </div>
+                    <h3>Deep Cleaning</h3>
+                    <p>Removes Dust, Grime & Allergens With Gentle, Effective Care.</p>
+                </div>
+                <div class="service-benefit-card text-center">
+                    <div class="card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1510074377623-8cf13fb86c08?auto=format&fit=crop&w=400&q=80" alt="Stain Removal">
+                        <div class="light-overlay"></div>
+                    </div>
+                    <h3>Stain & Odor Removal</h3>
+                    <p>Targeted Treatment For Spills & Tough Spots Without Harming Fibers.</p>
+                </div>
+                <div class="service-benefit-card text-center">
+                    <div class="card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=400&q=80" alt="Vintage Wash">
+                        <div class="light-overlay"></div>
+                    </div>
+                    <h3>Vintage Wash</h3>
+                    <p>Rejuvenates Old Rugs While Preserving Their Vintage Charm.</p>
+                </div>
+                <div class="service-benefit-card text-center">
+                    <div class="card-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=400&q=80" alt="Repairs">
+                        <div class="light-overlay"></div>
+                    </div>
+                    <h3>Repairs & Reweaving</h3>
+                    <p>Restore Damaged Fringes, Edges, Or Patterns By Our Expert Artisans.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cost Calculator -->
+    <section class="section calculator-section">
+        <div class="container">
+            <h2 class="section-title text-center">Cost Calculator</h2>
+            <div class="calculator-layout">
+                <!-- Left: Inputs -->
+                <div class="calc-sidebar">
+                    <div class="toggle-control">
+                        <p>Did you purchase the rug from Jaipur Rugs?</p>
+                        <label class="premium-switch">
+                            <input type="checkbox" id="purchaseToggle" checked>
+                            <span class="premium-slider"></span>
+                        </label>
+                    </div>
+                    
+                    <div class="input-block">
+                        <label>Approximate Size</label>
+                        <input type="number" id="width" placeholder="Enter Width" class="premium-input">
+                        <input type="number" id="height" placeholder="Enter Height" class="premium-input mt-2">
+                    </div>
+
+                    <div class="input-block">
+                        <label>Material</label>
+                        <select id="material" class="premium-select">
+                            <option value="" disabled selected>Select Material</option>
+                            <option value="wool">Wool</option>
+                            <option value="silk">Silk</option>
+                            <option value="viscose">Viscose</option>
+                            <option value="cotton">Cotton</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Middle: Image -->
+                <div class="calc-visual">
+                    <img src="service-rug-icon.png" alt="Rug Illustration" class="floating-rug">
+                </div>
+
+                <!-- Right: Result Card -->
+                <div class="calc-card">
+                    <div class="card-top">
+                        <span class="brand-sub">Jaipur</span>
+                        <div class="currency-selector">INR <span>⌄</span></div>
+                    </div>
+                    <div class="card-body">
+                        <h3>Estimated Cost</h3>
+                        <div class="result-price">
+                            <span class="symbol">₹</span>
+                            <span id="totalPrice" class="amount">XXXX</span>
+                        </div>
+                        <p class="price-note">the final cost is based on per sq. ft</p>
+                        <button class="btn-check-eligibility">Fill in your details to check your eligibility for a free wash.</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6-Step Process -->
+    <section class="section">
+        <div class="container">
+            <div class="process-flow">
+                <div class="process-item" id="step-inspection">
+                    <div class="process-icon-wrap">
+                        <svg viewBox="0 0 100 100" class="process-svg">
+                            <circle cx="45" cy="45" r="30" fill="none" stroke="#e6007e" stroke-width="8"/>
+                            <line x1="68" y1="68" x2="90" y2="90" stroke="#e6007e" stroke-width="12" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <p>Inspection</p>
+                </div>
+                <div class="process-arrow"></div>
+                <div class="process-item" id="step-dusting">
+                    <div class="process-icon-wrap">
+                        <svg viewBox="0 0 100 100" class="process-svg">
+                            <path d="M75,10 L30,60 L20,85 L45,75 L90,30 Z" fill="none" stroke="#e6007e" stroke-width="6"/>
+                            <line x1="30" y1="60" x2="45" y2="75" stroke="#e6007e" stroke-width="6"/>
+                            <path d="M15,20 L25,30 M10,45 L20,55" stroke="#e6007e" stroke-width="4" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <p>Dusting</p>
+                </div>
+                <div class="process-arrow"></div>
+                <div class="process-item" id="step-wash">
+                    <div class="process-icon-wrap">
+                        <svg viewBox="0 0 100 100" class="process-svg">
+                            <path d="M10,35 L15,85 L85,85 L90,35" fill="none" stroke="#e6007e" stroke-width="8" stroke-linecap="round"/>
+                            <path d="M10,45 C30,35 40,55 50,45 C60,35 70,55 90,45" fill="none" stroke="#e6007e" stroke-width="6" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <p>Wash</p>
+                </div>
+                <div class="process-arrow"></div>
+                <div class="process-item" id="step-drying">
+                    <div class="process-icon-wrap">
+                        <svg viewBox="0 0 100 100" class="process-svg">
+                            <path d="M50,10 C60,10 65,20 50,30 L20,50 L80,50 L50,30" fill="none" stroke="#e6007e" stroke-width="6" stroke-linecap="round"/>
+                            <rect x="30" y="50" width="40" height="35" fill="none" stroke="#e6007e" stroke-width="6"/>
+                        </svg>
+                    </div>
+                    <p>Drying</p>
+                </div>
+                <div class="process-arrow"></div>
+                <div class="process-item" id="step-quality">
+                    <div class="process-icon-wrap">
+                        <svg viewBox="0 0 100 100" class="process-svg">
+                            <path d="M50,10 L58,15 L68,12 L72,22 L82,24 L80,34 L88,42 L82,50 L88,58 L80,66 L82,76 L72,78 L68,88 L58,85 L50,90 L42,85 L32,88 L28,78 L18,76 L20,66 L12,58 L18,50 L12,42 L20,34 L18,24 L28,22 L32,12 L42,15 Z" fill="none" stroke="#e6007e" stroke-width="6"/>
+                            <path d="M35,50 L45,60 L65,40" fill="none" stroke="#e6007e" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <p>Quality Check</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restore Gallery (Before/After) -->
+    <section class="section restore-gallery-section">
+        <div class="container">
+            <h2 class="section-title text-center">Handled with the same love as when it was woven.</h2>
+            <p class="section-subtitle text-center">Every rug is handled with meticulous care. Slide to reveal our craftsmanship at its finest form.</p>
+            
+            <div class="restore-slider-container">
+                <div class="comparison-slider">
+                    <!-- Before State (Dirty) -->
+                    <img src="rug-before.png" alt="Dirty Rug" class="before-img">
+                    <div class="after-img-wrap">
+                        <!-- After State (Clean) -->
+                        <img src="rug-after.png" alt="Clean Rug" class="after-img">
+                    </div>
+                    <div class="slider-handle">
+                        <div class="handle-line"></div>
+                        <div class="handle-arrows">
+                            <span>◂</span>
+                            <span>▸</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AMC Section -->
+    <section class="amc-banner-section">
+        <div class="amc-banner-inner">
+            <div class="amc-content">
+                <p class="amc-subtitle">Rug care, cleaning &amp; restoration for life-long beauty.</p>
+                <h2 class="amc-title">Annual Maintenance Contract (AMC)</h2>
+                <a href="#" class="amc-btn">EXPLORE AMC PLANS</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- AMC Service Cards -->
+    <section class="amc-services-section">
+        <div class="amc-services-grid">
+            <div class="amc-service-card">
+                <div class="amc-sparkle-icon">
+                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M30 2 L34 26 L58 30 L34 34 L30 58 L26 34 L2 30 L26 26 Z" fill="#e6007e"/>
+                    </svg>
+                </div>
+                <h3>Stain-Resistant<br>Coating</h3>
+                <p>₹118 Per Square Foot</p>
+            </div>
+            <div class="amc-service-card">
+                <div class="amc-sparkle-icon">
+                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M30 2 L34 26 L58 30 L34 34 L30 58 L26 34 L2 30 L26 26 Z" fill="#e6007e"/>
+                    </svg>
+                </div>
+                <h3>Custom Rug Pads</h3>
+                <p>Contact For Pricing Based On Dimensions</p>
+            </div>
+            <div class="amc-service-card">
+                <div class="amc-sparkle-icon">
+                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M30 2 L34 26 L58 30 L34 34 L30 58 L26 34 L2 30 L26 26 Z" fill="#e6007e"/>
+                    </svg>
+                </div>
+                <h3>Rug Appraisal<br>Services</h3>
+                <p>Contact For Assessment Pricing</p>
+            </div>
+            <div class="amc-service-card">
+                <div class="amc-sparkle-icon">
+                    <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M30 2 L34 26 L58 30 L34 34 L30 58 L26 34 L2 30 L26 26 Z" fill="#e6007e"/>
+                    </svg>
+                </div>
+                <h3>Installation Services</h3>
+                <p>Contact For Quote Based On Rug Size And Location</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="section faq-section">
+        <div class="container">
+            <h2 class="faq-main-title">FREQUENTLY ASKED QUESTIONS</h2>
+            <div class="faq-accordion">
+                <!-- Question 1 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3>HOW OFTEN SHOULD I WASH MY RUGS?</h3>
+                        <span class="faq-toggle">-</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>We Recommend Deep-Cleaning Your Rug Every 12 To 18 Months, Depending On Your Household's Lifestyle And The Rug's Color. Handknotted Rugs Should Be Washed Every Three To Five Years.</p>
+                    </div>
+                </div>
+
+                <!-- Question 2 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3>WHAT IS THE PROCESS FOR GETTING MY RUG WASHED?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>Our process involves expert inspection, dusting, eco-friendly washing, controlled drying, and a final quality check to ensure your rug is returned in pristine condition.</p>
+                    </div>
+                </div>
+
+                <!-- Question 3 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3>ARE THERE ANY CHANGES FOR PICKUP AND DELIVERY?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>We offer complimentary pickup and delivery services within certain regions for our customers. Any updates to schedules or areas will be communicated during the booking.</p>
+                    </div>
+                </div>
+
+                <!-- Question 4 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3>WHAT IF MY RUG IS DAMAGED?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>Our master artisans specialize in reweaving and repairing all types of rug damage, ensuring your valuable piece is restored with historical accuracy.</p>
+                    </div>
+                </div>
+
+                <!-- Question 5 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3>IS THE WASHING SERVICE AVAILABLE OUTSIDE INDIA?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>Currently, our professional washing service is optimized for the Indian market, but we are expanding. Please contact our international support for local recommendations.</p>
+                    </div>
+                </div>
+
+                <!-- Question 6 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3>IMPORTANT TERMS AND CONDITIONS</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>Detailed T&Cs regarding liability, insurance, and service scope are available for review before every pickup.</p>
+                    </div>
+                </div>
+
+                <!-- Question 7 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3>LOGISTICS AND SERVICE TERMS</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>Our logistics network ensures safe transit with specialized packing. Service terms define the expected turnaround time based on rug size and material.</p>
+                    </div>
+                </div>
+
+                <!-- Question 8 -->
+                <div class="faq-item">
+                    <div class="faq-header">
+                        <h3>LOGISTICS COST SHARING FOR JAIPUR RUGS CUSTOMERS</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>For rugs purchased from us, we offer prioritized logistics and shared cost models as part of our lifetime care commitment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <h2>JAIPUR RUGS</h2>
+                <div class="newsletter">
+                    <p class="newsletter-title">SUBSCRIBE TO NEWSLETTER</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter you email">
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>ABOUT</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Our story</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">The founder</a></li>
+                        <li><a href="#">The company</a></li>
+                        <li><a href="#">The Designer</a></li>
+                        <li><a href="#">Featured Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div class="link-column">
+                    <h4>GUIDES & POLICIES</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Sitemap</a></li>
+                        <li><a href="#">CSR Policy</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Anti-slip Guide</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Condition</a></li>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="link-column">
+                    <h4>PRESS & EVENTS</h4>
+                    <ul>
+                        <li><a href="#">Media</a></li>
+                        <li><a href="#">Trade Events</a></li>
+                    </ul>
+                    <h4 class="mt-4">CATALOGUE</h4>
+                    <h4>JR RESIDENCY</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-bar">
+                <div class="contact-info">
+                    <span class="get-in-touch">GET IN TOUCH</span>
+                    <span class="phone">T. +91 8000295928</span>
+                    <a href="mailto:shop@jaipurrugs.com" class="email">shop@jaipurrugs.com</a>
+                </div>
+                <div class="social-icons">
+                    <a href="#">P</a>
+                    <a href="#">in</a>
+                    <a href="#">X</a>
+                    <a href="#">Yt</a>
+                    <a href="#">Ig</a>
+                    <a href="#">Wa</a>
+                    <a href="#">Fb</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>©2026 jaipurrugs.com | All Rights Reserved</p>
+            <p>Powered by: Pixxel Digital</p>
+        </div>
+    </footer>
+
+    <script src="services.js"></script>
+</body>
+</html>

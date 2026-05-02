@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jaipur Rugs - Handcrafted Rugs and Carpets</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Script -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar">
+        <span>Get A Free <u>Visual Consultation</u></span>
+        <button class="close-btn">&times;</button>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="header-nav">
+            <nav class="top-nav">
+                <a href="shop.html" class="active">SHOP</a>
+                <a href="style-page.html">STYLE</a>
+                <a href="designers.html">DESIGNERS</a>
+                <a href="services.html">SERVICES</a>
+                <a href="custom.html">CUSTOM</a>
+            </nav>
+        </div>
+        
+        <div class="header-bottom">
+            <div class="logo">
+                <a href="index.html"><h1>JAIPUR RUGS</h1></a>
+            </div>
+            <div class="search-container">
+                <input type="text" placeholder="Search" class="search-input">
+                <div class="search-icons">
+                    <span class="icon-camera"></span>
+                    <span class="icon-search"></span>
+                </div>
+            </div>
+            <div class="user-actions">
+                <a href="#" class="icon icon-heart"></a>
+                <a href="#" class="icon icon-bag"></a>
+                <a href="#" class="icon icon-user"></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section — Cinematic Video -->
+    <section class="video-hero" id="heroSlider">
+        <!-- Fullscreen background video -->
+        <video
+            class="video-bg"
+            src="10200819-uhd_4096_2160_25fps.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto">
+        </video>
+
+        <!-- Layered gradient overlay for cinematic depth -->
+        <div class="video-overlay"></div>
+
+        <!-- Hero content — bottom-left, IBM Plex Sans -->
+        <div class="video-hero-content">
+            <p class="video-subtitle">Handcrafted &nbsp;|&nbsp; Timeless &nbsp;|&nbsp; Yours</p>
+            <h1 class="video-title">Where Craft<br>Meets Soul</h1>
+            <a href="style-page.html" class="video-cta">EXPLORE THE COLLECTION</a>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="scroll-indicator">
+            <span></span>
+            <p>Scroll</p>
+        </div>
+
+        <!-- Hero Slider Arrows -->
+        <button class="slider-arrow prev">&lsaquo;</button>
+        <button class="slider-arrow next">&rsaquo;</button>
+
+        <!-- Hero Dots -->
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+
+
+    <!-- Features -->
+    <section class="features">
+        <div class="feature-item">
+            <div class="feature-icon icon-1"></div>
+            <p>Fair Trade</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon icon-2"></div>
+            <p>Handcrafted</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon icon-3"></div>
+            <p>Made With Genuine Fabric</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon icon-4"></div>
+            <p>Sustainable</p>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon icon-5"></div>
+            <p>Community Support</p>
+        </div>
+    </section>
+
+    <!-- Collections -->
+    <section class="collections section">
+        <div class="container">
+            <h2 class="section-title">Collection</h2>
+            <div class="grid-5">
+                <a href="#" class="collection-card">
+                    <div class="collection-img-wrap">
+                        <img src="collection-abstract.jpg" alt="Abstract">
+                        <div class="hover-overlay"></div>
+                    </div>
+                    <span class="collection-title">ABSTRACT</span>
+                </a>
+                <a href="#" class="collection-card">
+                    <div class="collection-img-wrap">
+                        <img src="collection-geometric.jpg" alt="Geometric">
+                        <div class="hover-overlay"></div>
+                    </div>
+                    <span class="collection-title">GEOMETRIC</span>
+                </a>
+                <a href="#" class="collection-card">
+                    <div class="collection-img-wrap">
+                        <img src="collection-moroccan.jpg" alt="Moroccan">
+                        <div class="hover-overlay"></div>
+                    </div>
+                    <span class="collection-title">MOROCCAN</span>
+                </a>
+                <a href="#" class="collection-card">
+                    <div class="collection-img-wrap">
+                        <img src="collection-oriental.jpg" alt="Oriental">
+                        <div class="hover-overlay"></div>
+                    </div>
+                    <span class="collection-title">ORIENTAL</span>
+                </a>
+                <a href="#" class="collection-card">
+                    <div class="collection-img-wrap">
+                        <img src="collection-vintage.jpg" alt="Vintage">
+                        <div class="hover-overlay"></div>
+                    </div>
+                    <span class="collection-title">VINTAGE</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop By Style Banner -->
+    <section class="style-banner-home section">
+        <div class="container">
+            <h2 class="section-title">Find Your Signature Style</h2>
+            <p>From Modern Minimalist to Timeless Traditional, discover rugs that define your living space.</p>
+            <a href="style-page.html" class="btn-premium">EXPLORE STYLES</a>
+        </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section class="bestsellers section">
+        <div class="container relative">
+            <h2 class="section-title">Bestsellers For A Reason</h2>
+            <div class="product-slider relative">
+                <button class="bestseller-arrow prev">&lsaquo;</button>
+                <div class="grid-4">
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <span class="badge">5'8 x 5'11 ft</span>
+                            <img src="bestseller-1.jpg" alt="Adrift" class="product-img">
+                            <div class="hover-overlay"></div>
+                        </div>
+                        <div class="product-info">
+                            <p class="material">Hand Tufted-Wool & Viscose</p>
+                            <div class="price-row">
+                                <h3 class="product-name">Adrift</h3>
+                                <span class="price">₹28,170</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <span class="badge">4 x 6 ft</span>
+                            <img src="bestseller-2.jpg" alt="Adrift" class="product-img">
+                            <div class="hover-overlay"></div>
+                        </div>
+                        <div class="product-info">
+                            <p class="material">Hand Tufted-Wool</p>
+                            <div class="price-row">
+                                <h3 class="product-name">Adrift</h3>
+                                <span class="price">₹ 20,160</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <span class="badge">4 x 6'2.5 ft</span>
+                            <img src="bestseller-3.jpg" alt="Pichwai" class="product-img">
+                            <div class="hover-overlay"></div>
+                        </div>
+                        <div class="product-info">
+                            <p class="material">Cotton Cloth</p>
+                            <div class="price-row">
+                                <h3 class="product-name">Pichwai</h3>
+                                <span class="price">₹ 1,49,880</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <span class="badge">2 x 3 ft</span>
+                            <img src="bestseller-4.jpg" alt="Wall Installation" class="product-img">
+                            <div class="hover-overlay"></div>
+                        </div>
+                        <div class="product-info">
+                            <p class="material">Wool</p>
+                            <div class="price-row">
+                                <h3 class="product-name">Wall installation</h3>
+                                <span class="price">₹ 26,270</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="bestseller-arrow next">&rsaquo;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured In -->
+    <section class="featured-in section">
+        <div class="container">
+            <h2 class="section-title">Featured In</h2>
+            <video src="VID-20260430-WA0022.mp4" autoplay loop muted playsinline></video>
+        </div>
+    </section>
+
+    <!-- Faces Collection -->
+    <section class="section">
+        <div class="container relative">
+            <h2 class="section-title">Discover From The Faces Collection</h2>
+            <div class="product-slider relative">
+                <button class="bestseller-arrow prev">&lsaquo;</button>
+                <div class="grid-4">
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <span class="badge">5 x 8 ft</span>
+                            <img src="collection-1.png" alt="Sukima" class="product-img">
+                            <div class="hover-overlay"></div>
+                        </div>
+                        <div class="product-info">
+                            <p class="material">Hand Tufted-Wool & Viscose</p>
+                            <div class="price-row">
+                                <h3 class="product-name">Sukima</h3>
+                                <span class="price">₹ 79,800</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <span class="badge">8 x 5 ft</span>
+                            <img src="collection-2.png" alt="Kasane" class="product-img">
+                            <div class="hover-overlay"></div>
+                        </div>
+                        <div class="product-info">
+                            <p class="material">Hand Tufted-Wool</p>
+                            <div class="price-row">
+                                <h3 class="product-name">Kasane</h3>
+                                <span class="price">₹ 79,800</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <span class="badge">4 x 6 ft</span>
+                            <img src="collection-3.png" alt="Kigumi" class="product-img">
+                            <div class="hover-overlay"></div>
+                        </div>
+                        <div class="product-info">
+                            <p class="material">Hand Tufted-Wool & Viscose</p>
+                            <div class="price-row">
+                                <h3 class="product-name">Kigumi</h3>
+                                <span class="price">₹ 47,880</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card">
+                        <div class="product-image-container">
+                            <span class="badge">5 x 8 ft</span>
+                            <img src="collection-4.png" alt="Bokashi" class="product-img">
+                            <div class="hover-overlay"></div>
+                        </div>
+                        <div class="product-info">
+                            <p class="material">Hand Tufted-Wool & Viscose</p>
+                            <div class="price-row">
+                                <h3 class="product-name">Bokashi</h3>
+                                <span class="price">₹ 79,800</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="bestseller-arrow next">&rsaquo;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Awards Section -->
+    <section class="awards section">
+        <div class="container">
+            <img src="awards-banner.png" alt="Awards">
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="section reviews-section">
+        <div class="container relative">
+            <h2 class="section-title center">Customer Reviews</h2>
+            <div class="reviews-slider relative">
+                <button class="review-arrow prev" id="revPrev">&#10094;</button>
+                <div class="reviews-track-container">
+                    <div class="reviews-track" id="revTrack">
+                        <div class="review-card">
+                            <div class="hover-overlay-premium"></div>
+                            <p class="review-text">“The detailing in the rugs is impressive—makes them feel more like art pieces than just home décor.”</p>
+                            <span class="review-author">-Shruti Malhotra</span>
+                        </div>
+                        <div class="review-card">
+                            <div class="hover-overlay-premium"></div>
+                            <p class="review-text">“The collection is impressive & well-curated, but adding more detailed customization or filtering options would make it even better.”</p>
+                            <span class="review-author">-Jammie Shah</span>
+                        </div>
+                        <div class="review-card">
+                            <div class="hover-overlay-premium"></div>
+                            <p class="review-text">“Recently purchased a hand-knotted rug for my living room and the quality exceeded expectations.”</p>
+                            <span class="review-author">- Aries Dixit</span>
+                        </div>
+                        <!-- Newly Added Reviews -->
+                        <div class="review-card">
+                            <div class="hover-overlay-premium"></div>
+                            <p class="review-text">“The craftsmanship goes beyond words. We bought the intricate wool carpet and it transformed our dining area entirely.”</p>
+                            <span class="review-author">- Amit Sharma</span>
+                        </div>
+                        <div class="review-card">
+                            <div class="hover-overlay-premium"></div>
+                            <p class="review-text">“Unmatched elegance and deep, rich colors. Customer support helped us find the perfect traditional weave for our study.”</p>
+                            <span class="review-author">- Sarah Jennings</span>
+                        </div>
+                        <div class="review-card">
+                            <div class="hover-overlay-premium"></div>
+                            <p class="review-text">“A masterpiece that commands the room. You can genuinely feel the artisanal dedication in every hand-tied knot.”</p>
+                            <span class="review-author">- Rajiv Mehta</span>
+                        </div>
+                        <div class="review-card">
+                            <div class="hover-overlay-premium"></div>
+                            <p class="review-text">“I've purchased many rugs, but none feel quite as luxurious and thoughtfully designed as these. Truly a premium experience.”</p>
+                            <span class="review-author">- Elena Rostova</span>
+                        </div>
+                        <div class="review-card">
+                            <div class="hover-overlay-premium"></div>
+                            <p class="review-text">“The modern patterns perfectly balance classical weaving techniques. Highly recommend to anyone seeking timeless decor.”</p>
+                            <span class="review-author">- David Chen</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="review-arrow next" id="revNext">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Visit Stores Banner -->
+    <section class="store-banner">
+        <div class="store-banner-inner" style="background-image: url('showroom-banner.png');">
+            <div class="banner-content">
+                <p>Visit our stores to experience handcrafted rugs up close.</p>
+                <h2>AT JAIPUR RUGS</h2>
+                <a href="#" class="btn-outline">EXPLORE THE STORES</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates -->
+    <section class="certificates section">
+        <div class="container">
+            <h2 class="section-title center">Certificates</h2>
+            <div class="logos-grid cert-grid">
+                <div class="logo-placeholder">Rugmark</div>
+                <div class="logo-placeholder">Goodweave</div>
+                <div class="logo-placeholder">SA 8000</div>
+                <div class="logo-placeholder">Care & Fair</div>
+                <div class="logo-placeholder">ISO 9001:2015</div>
+                <div class="logo-placeholder">Oeko-Tex Standard 100</div>
+                <div class="logo-placeholder">C-TPAT</div>
+                <div class="logo-placeholder">SMETA</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <h2>JAIPUR RUGS</h2>
+                <div class="newsletter">
+                    <p class="newsletter-title">SUBSCRIBE TO NEWSLETTER</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter you email">
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>ABOUT</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Our story</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">The founder</a></li>
+                        <li><a href="#">The company</a></li>
+                        <li><a href="#">The Designer</a></li>
+                        <li><a href="#">Featured Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div class="link-column">
+                    <h4>GUIDES & POLICIES</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Sitemap</a></li>
+                        <li><a href="#">CSR Policy</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Anti-slip Guide</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Condition</a></li>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="link-column">
+                    <h4>PRESS & EVENTS</h4>
+                    <ul>
+                        <li><a href="#">Media</a></li>
+                        <li><a href="#">Trade Events</a></li>
+                    </ul>
+                    <h4 class="mt-4">CATALOGUE</h4>
+                    <h4>JR RESIDENCY</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-bar">
+                <div class="contact-info">
+                    <span class="get-in-touch">GET IN TOUCH</span>
+                    <span class="phone">T. +91 8000295928</span>
+                    <a href="mailto:shop@jaipurrugs.com" class="email">shop@jaipurrugs.com</a>
+                </div>
+                <div class="social-icons">
+                    <a href="#">P</a>
+                    <a href="#">in</a>
+                    <a href="#">X</a>
+                    <a href="#">Yt</a>
+                    <a href="#">Ig</a>
+                    <a href="#">Wa</a>
+                    <a href="#">Fb</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>©2026 jaipurrugs.com | All Rights Reserved</p>
+            <p>Powered by: Pixxel Digital</p>
+        </div>
+    </footer>
+</body>
+</html>

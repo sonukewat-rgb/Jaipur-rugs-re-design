@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Rugs - Jaipur Rugs</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="custom.css">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- React & Three.js Import Map -->
+    <script type="importmap">
+    {
+      "imports": {
+        "react": "https://esm.sh/react@18.2.0",
+        "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+        "three": "https://esm.sh/three@0.158.0",
+        "@react-three/fiber": "https://esm.sh/@react-three/fiber@8.15.11?external=react,react-dom,three",
+        "@react-three/drei": "https://esm.sh/@react-three/drei@9.88.17?external=react,react-dom,three,@react-three/fiber"
+      }
+    }
+    </script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+<body>
+    <!-- Top Notification Bar -->
+    <div class="top-bar">
+        <span>Get A Free Visual Consultation</span>
+        <button class="close-bar">×</button>
+    </div>
+
+    <!-- Header (Same as index but with Custom Active) -->
+    <!-- Main Header -->
+    <header class="main-header" style="background: #ffffff; border-bottom: 1px solid #f0f0f0;">
+        <div class="header-nav">
+            <nav class="top-nav" style="display: flex; gap: 30px;">
+                <a href="index.html" style="color: #666;">SHOP</a>
+                <a href="style-page.html" style="color: #666;">STYLE</a>
+                <a href="designers.html" style="color: #666;">DESIGNERS</a>
+                <a href="services.html" style="color: #666;">SERVICES</a>
+                <a href="custom.html" class="active" style="color: #000;">CUSTOM</a>
+            </nav>
+        </div>
+        
+        <div class="header-bottom">
+            <div class="logo">
+                <a href="index.html" style="text-decoration: none; color: inherit;"><h1 style="color: #000;">JAIPUR RUGS</h1></a>
+            </div>
+            <div class="search-container">
+                <input type="text" placeholder="Search" class="search-input" style="background: rgba(0,0,0,0.03); border-color: rgba(0,0,0,0.05); color: #111;">
+                <div class="search-icons">
+                    <span class="icon-camera"></span>
+                    <span class="icon-search"></span>
+                </div>
+            </div>
+            <div class="user-actions">
+                <a href="#" class="icon icon-heart"></a>
+                <a href="#" class="icon icon-bag"></a>
+                <a href="#" class="icon icon-user"></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="custom-hero" id="interactiveHero">
+        <video autoplay muted loop playsinline class="hero-video-bg" id="heroVideo">
+            <source src="Firefly so make the rug in motion movable an smart and interactive  758544.mp4" type="video/mp4">
+        </video>
+        <div class="hero-video-overlay"></div>
+        
+        <div class="slider-arrow prev">‹</div>
+        <div class="container hero-content text-left" id="heroContent">
+            <a href="index.html" style="color: #dfb2c4; font-size: 11px; text-decoration: none; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 10px; display: inline-block; font-weight: 400; opacity: 0.9;">Home</a>
+            <p class="expert-tag">The Art of Customization</p>
+            <h1 class="hero-title">Custom Rugs: <br>Personal Comfort For Your Home</h1>
+            <div class="hero-buttons">
+                <a href="#r3f-configurator-root" class="btn-outline">Start Designing</a>
+                <a href="#" class="btn-outline">Consult an Expert</a>
+            </div>
+        </div>
+        <div class="slider-arrow next">›</div>
+        <div class="pagination-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <script>
+        // Smooth Mouse Parallax for "Smart & Movable" feel
+        const hero = document.getElementById('interactiveHero');
+        const video = document.getElementById('heroVideo');
+        const content = document.getElementById('heroContent');
+
+        hero.addEventListener('mousemove', (e) => {
+            const { clientX, clientY } = e;
+            const { width, height } = hero.getBoundingClientRect();
+            
+            // Calculate movement ratios (-1 to 1)
+            const moveX = (clientX / width - 0.5) * 2;
+            const moveY = (clientY / height - 0.5) * 2;
+
+            // Move video slightly in opposite direction
+            video.style.transform = `translate(calc(-50% + ${moveX * -20}px), calc(-50% + ${moveY * -20}px))`;
+            
+            // Move content slightly in mouse direction
+            content.style.transform = `translate(${moveX * 15}px, ${moveY * 15}px)`;
+        });
+
+        // Reset on mouse leave
+        hero.addEventListener('mouseleave', () => {
+            video.style.transform = `translate(-50%, -50%)`;
+            content.style.transform = `translate(0, 0)`;
+        });
+    </script>
+
+    <!-- Intro Section -->
+    <section class="intro-section container text-center">
+        <h2>Custom Rugs: Personal Comfort For Your Home</h2>
+        <p class="intro-text">
+            Bring comfort and elegance to your home with the ideal custom rug! Whether you need a custom-sized rug for a particular space or want a custom-made rug to reflect your personal style, we can do it all. From limitless designs to any size and material, your custom Rugs And Carpets will function and look beautiful as you incorporate them into your living spaces. From luxurious custom carpets for your living room to custom sized Rugs for your children’s room, our selection of custom rugs in India caters to your needs and exceeds your expectations. <a href="#" class="read-more">Read More</a>
+        </p>
+    </section>
+
+    <!-- Interactive Builder Section -->
+    <section class="builder-section">
+        <div class="container" style="max-width: 1400px; padding: 0 40px;">
+            <h2 class="section-title text-center" style="font-family: 'Inter', sans-serif; font-weight: 500; margin-bottom: 50px;">Customize Your Rug</h2>
+            <div id="r3f-configurator-root"></div>
+        </div>
+    </section>
+
+    <!-- Create Your Own Section -->
+    <section class="create-own-section bg-light">
+        <div class="container">
+            <div class="create-own-header text-center">
+                <h2>Create Your Own Rug</h2>
+                <p>Send Us Your Own Design</p>
+            </div>
+            <form class="create-own-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>FIRST NAME</label>
+                        <input type="text" placeholder="Enter First Name">
+                    </div>
+                    <div class="form-group">
+                        <label>LAST NAME</label>
+                        <input type="text" placeholder="Enter Last Name">
+                    </div>
+                    <div class="form-group">
+                        <label>EMAIL ID</label>
+                        <input type="email" placeholder="Enter Email Id">
+                    </div>
+                    <div class="form-group">
+                        <label>COUNTRY</label>
+                        <input type="text" placeholder="Enter Country Name">
+                    </div>
+                    <div class="form-group full-width">
+                        <label>CONTACT NO.</label>
+                        <input type="tel" placeholder="Enter Contact No.">
+                    </div>
+                    <div class="form-group full-width">
+                        <label>MESSAGE</label>
+                        <textarea placeholder="I Was Thinking If My Rug Could Have A..."></textarea>
+                    </div>
+                </div>
+                <div class="upload-zone">
+                    <div class="upload-box">
+                        <span class="upload-icon">📁</span>
+                        <p>Drag and drop files here or click to upload</p>
+                    </div>
+                    <button type="submit" class="btn-submit">SEND</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Suggested Products -->
+    <section class="suggested-products container">
+        <h2 class="section-title text-center">Suggested For You</h2>
+        <div class="products-grid">
+            <!-- Product Item -->
+            <div class="product-item">
+                <img src="collection-1.png" alt="Kavi" class="product-image">
+                <p class="product-category">Kavi</p>
+                <p class="product-size">5'8" x 9'11"</p>
+            </div>
+            <div class="product-item">
+                <img src="collection-2.png" alt="Free Verse" class="product-image">
+                <p class="product-category">Free Verse</p>
+                <p class="product-size">5'8" x 9'11"</p>
+            </div>
+            <div class="product-item">
+                <img src="collection-3.png" alt="Uncut" class="product-image">
+                <p class="product-category">Uncut</p>
+                <p class="product-size">5'8" x 9'11"</p>
+            </div>
+            <div class="product-item">
+                <img src="collection-4.png" alt="Project Error" class="product-image">
+                <p class="product-category">Project Error</p>
+                <p class="product-size">5'8" x 9'11"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Timeline -->
+    <section class="process-timeline bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Design Process</h2>
+            <div class="process-cards">
+                <div class="process-card">
+                    <img src="media__1777668364303.jpg" alt="Design Freeze" class="process-image">
+                    <h3>DESIGN FREEZE</h3>
+                </div>
+                <div class="process-card">
+                    <img src="media__1777668364305.jpg" alt="Carding & Spinning" class="process-image">
+                    <h3>CARDING & SPINNING</h3>
+                </div>
+                <div class="process-card">
+                    <img src="media__1777668368964.jpg" alt="Updates from the Village" class="process-image">
+                    <h3>UPDATES FROM THE VILLAGE</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-brand">
+                <h2>JAIPUR RUGS</h2>
+                <div class="newsletter">
+                    <p class="newsletter-title">SUBSCRIBE TO NEWSLETTER</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter you email">
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <div class="link-column">
+                    <h4>ABOUT</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Our story</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">The founder</a></li>
+                        <li><a href="#">The company</a></li>
+                        <li><a href="#">The Designer</a></li>
+                        <li><a href="#">Featured Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div class="link-column">
+                    <h4>GUIDES & POLICIES</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Sitemap</a></li>
+                        <li><a href="#">CSR Policy</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Anti-slip Guide</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Condition</a></li>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="link-column">
+                    <h4>PRESS & EVENTS</h4>
+                    <ul>
+                        <li><a href="#">Media</a></li>
+                        <li><a href="#">Trade Events</a></li>
+                    </ul>
+                    <h4 class="mt-4">CATALOGUE</h4>
+                    <h4>JR RESIDENCY</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container bottom-bar">
+                <div class="contact-info">
+                    <span class="get-in-touch">GET IN TOUCH</span>
+                    <span class="phone">T. +91 8000295928</span>
+                    <a href="mailto:shop@jaipurrugs.com" class="email">shop@jaipurrugs.com</a>
+                </div>
+                <div class="social-icons">
+                    <a href="#">P</a>
+                    <a href="#">in</a>
+                    <a href="#">X</a>
+                    <a href="#">Yt</a>
+                    <a href="#">Ig</a>
+                    <a href="#">Wa</a>
+                    <a href="#">Fb</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>©2026 jaipurrugs.com | All Rights Reserved</p>
+            <p>Powered by: Pixxel Digital</p>
+        </div>
+    </footer>
+
+    <script src="custom.js"></script>
+    <script type="text/babel" data-type="module">
+        import React, { useState, Suspense, useEffect, useMemo } from 'react';
+        import { createRoot } from 'react-dom/client';
+        import * as THREE from 'three';
+        import { Canvas } from '@react-three/fiber';
+        import { OrbitControls, Environment } from '@react-three/drei';
+
+        function Sofa({ position, rotation }) {
+            return (
+                <group position={position} rotation={rotation}>
+                    <mesh position={[0, 0.25, 0]} castShadow receiveShadow>
+                        <boxGeometry args={[3, 0.5, 1]} />
+                        <meshStandardMaterial color="#f4e1e6" roughness={0.5} />
+                    </mesh>
+                    <mesh position={[0, 0.75, -0.4]} castShadow receiveShadow>
+                        <boxGeometry args={[3, 0.5, 0.2]} />
+                        <meshStandardMaterial color="#f4e1e6" roughness={0.5} />
+                    </mesh>
+                    <mesh position={[-1.4, 0.6, 0]} castShadow receiveShadow>
+                        <boxGeometry args={[0.2, 0.4, 1]} />
+                        <meshStandardMaterial color="#f4e1e6" roughness={0.5} />
+                    </mesh>
+                    <mesh position={[1.4, 0.6, 0]} castShadow receiveShadow>
+                        <boxGeometry args={[0.2, 0.4, 1]} />
+                        <meshStandardMaterial color="#f4e1e6" roughness={0.5} />
+                    </mesh>
+                    <mesh position={[-0.7, 0.55, 0.1]} rotation={[-0.05, 0, 0]} castShadow receiveShadow>
+                        <boxGeometry args={[1.2, 0.2, 0.8]} />
+                        <meshStandardMaterial color="#faedf0" roughness={0.6} />
+                    </mesh>
+                    <mesh position={[0.7, 0.55, 0.1]} rotation={[-0.05, 0, 0]} castShadow receiveShadow>
+                        <boxGeometry args={[1.2, 0.2, 0.8]} />
+                        <meshStandardMaterial color="#faedf0" roughness={0.6} />
+                    </mesh>
+                </group>
+            );
+        }
+
+        function Chair({ position, rotation }) {
+            return (
+                <group position={position} rotation={rotation}>
+                    <mesh position={[0, 0.3, 0]} castShadow receiveShadow>
+                        <boxGeometry args={[1, 0.6, 1]} />
+                        <meshStandardMaterial color="#f4e1e6" roughness={0.5} />
+                    </mesh>
+                    <mesh position={[0, 0.7, -0.4]} castShadow receiveShadow>
+                        <boxGeometry args={[1, 0.4, 0.2]} />
+                        <meshStandardMaterial color="#f4e1e6" roughness={0.5} />
+                    </mesh>
+                </group>
+            );
+        }
+
+        function Rug({ rugColor, rugShape, rugSize, textureUrl }) {
+            const [localTexture, setLocalTexture] = React.useState(null);
+            const [opacity, setOpacity] = React.useState(1);
+
+            React.useEffect(() => {
+                if (textureUrl !== 'none') {
+                    // Start fade out
+                    setOpacity(0.5);
+                    const loader = new THREE.TextureLoader();
+                    loader.load(textureUrl, (tex) => {
+                        tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+                        if (rugShape === 'round' || rugSize === '8round') {
+                            tex.repeat.set(1, 1);
+                        } else {
+                            tex.repeat.set(1, 1.5);
+                        }
+                        setLocalTexture(tex);
+                        // Fade back in
+                        setOpacity(1);
+                    });
+                } else {
+                    setLocalTexture(null);
+                }
+            }, [textureUrl, rugShape, rugSize]);
+
+            let rugWidth = 4;
+            let rugLength = 2.5;
+
+            if (rugSize === '5x8') { rugWidth = 4.5; rugLength = 3.2; }
+            if (rugSize === '4x6') { rugWidth = 3; rugLength = 2; }
+            if (rugSize === '8round') { rugWidth = 3.5; rugLength = 3.5; }
+
+            return (
+                <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0.01, 0]} receiveShadow>
+                    {rugShape === 'round' || rugSize === '8round' ? (
+                        <circleGeometry args={[rugWidth/2, 64]} />
+                    ) : (
+                        <planeGeometry args={[rugWidth, rugLength]} />
+                    )}
+                    <meshStandardMaterial 
+                        color={localTexture ? "#ffffff" : rugColor} 
+                        map={localTexture} 
+                        roughness={0.9} 
+                        transparent={true}
+                        opacity={opacity}
+                        transition="opacity 0.3s ease"
+                    />
+                </mesh>
+            );
+        }
+
+        function LivingRoom({ rugColor, rugShape, rugSize, textureUrl }) {
+            return (
+                <group>
+                    <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.01, 0]} receiveShadow>
+                        <planeGeometry args={[30, 30]} />
+                        <meshStandardMaterial color="#555555" roughness={0.9} />
+                    </mesh>
+
+                    <Rug rugColor={rugColor} rugShape={rugShape} rugSize={rugSize} textureUrl={textureUrl} />
+
+                    <Sofa position={[0, 0, -2.8]} rotation={[0, 0, 0]} />
+                    <Sofa position={[0, 0, 2.8]} rotation={[0, Math.PI, 0]} />
+                    <Chair position={[-2.8, 0, 0]} rotation={[0, Math.PI / 2, 0]} />
+                    <Chair position={[2.8, 0, 0]} rotation={[0, -Math.PI / 2, 0]} />
+                    
+                    <mesh position={[1.8, 0.2, 0]} castShadow receiveShadow>
+                        <cylinderGeometry args={[0.5, 0.5, 0.4, 32]} />
+                        <meshStandardMaterial color="#111111" roughness={0.5} />
+                    </mesh>
+                </group>
+            );
+        }
+
+        function SwatchCarousel({ items, selectedValue, onSelect }) {
+            const [startIndex, setStartIndex] = useState(0);
+            const visibleCount = 3;
+
+            const next = () => {
+                if (startIndex + visibleCount < items.length) setStartIndex(s => s + 1);
+            };
+            const prev = () => {
+                if (startIndex > 0) setStartIndex(s => s - 1);
+            };
+
+            return (
+                <div style={{ display: 'flex', alignItems: 'center', margin: '0 -15px' }}>
+                    <button onClick={prev} disabled={startIndex === 0} className="carousel-arrow">‹</button>
+                    <div style={{ display: 'flex', gap: '15px', overflow: 'hidden', flex: 1 }}>
+                        {items.slice(startIndex, startIndex + visibleCount).map(item => (
+                            <div key={item.name} style={{ flex: '1 0 calc(33.333% - 10px)' }} className={`r3f-swatch ${selectedValue === item.value ? 'active' : ''}`} onClick={() => onSelect(item.value)}>
+                                <div className="r3f-swatch-visual" style={{ 
+                                    backgroundImage: item.preview ? `url('${item.preview}')` : 'none', 
+                                    backgroundColor: item.color || '#e2e8f0', 
+                                    borderRadius: item.borderRadius || '8px'
+                                }}>
+                                    {item.labelInner && <span style={{fontSize:'10px', marginTop:'35px', display:'inline-block'}}>{item.labelInner}</span>}
+                                </div>
+                                <div className="r3f-swatch-label">{item.name}</div>
+                            </div>
+                        ))}
+                    </div>
+                    <button onClick={next} disabled={startIndex + visibleCount >= items.length} className="carousel-arrow">›</button>
+                </div>
+            );
+        }
+
+        function Configurator() {
+            const [color, setColor] = useState('#ffffff');
+            const [size, setSize] = useState('5x8');
+            const [shape, setShape] = useState('round');
+            
+            const textures = [
+                { name: 'Red', value: 'custom-red.png', preview: 'custom-red.png' },
+                { name: 'Blue', value: 'custom-blue.png', preview: 'custom-blue.png' },
+                { name: 'White', value: 'custom-white.png', preview: 'custom-white.png' }
+            ];
+            const [texture, setTexture] = useState(textures[0].value);
+
+            const sizes = [
+                { name: '5×8ft.', value: '5x8', preview: 'custom-size-1.png' },
+                { name: '8 round ft.', value: '8round', preview: 'custom-size-2.png' },
+                { name: '4×6ft.', value: '4x6', preview: 'custom-size-3.png' },
+                { name: '10×14ft.', value: '10x14', color: '#f5f5f5', labelInner: '10×14ft.' },
+                { name: 'Runner', value: 'runner', color: '#f5f5f5', labelInner: 'Runner' }
+            ];
+            
+            const materials = [
+                { name: 'Silk', value: 'silk', preview: 'custom-silk.png' },
+                { name: 'Wool', value: 'wool', preview: 'custom-wool.jpg' },
+                { name: 'Acrylic', value: 'acrylic', preview: 'custom-acrylic.png' },
+                { name: 'Bamboo Silk', value: 'bamboo', color: '#e2e8f0' }
+            ];
+
+            const shapes = [
+                { name: 'Circle', value: 'round', preview: 'shape-circle.jpg', borderRadius: '50%' },
+                { name: 'Rectangle', value: 'rectangle', preview: 'shape-rectangle.jpg', borderRadius: '4px' },
+                { name: 'Irregular', value: 'irregular', preview: 'shape-irregular.png', borderRadius: '30% 70% 70% 30% / 30% 30% 70% 70%' }
+            ];
+
+            const weaves = [
+                { name: 'Hand Knotted', value: 'knotted', preview: 'construction_handknotted.png' },
+                { name: 'Shag', value: 'shag', preview: 'construction_shag.png' },
+                { name: 'Flat Weave', value: 'flat', preview: 'construction_flatweave.png' },
+                { name: 'Tufted', value: 'tufted', preview: 'construction_handtufted.png' }
+            ];
+
+            const patterns = [
+                { name: 'Floral', value: 'floral', preview: 'pattern-floral.png' },
+                { name: 'Geometric', value: 'geometric', preview: 'pattern-geometric.png' },
+                { name: 'Moroccan', value: 'moroccan', preview: 'pattern-moroccan.png' },
+                { name: 'Solid', value: 'solid', preview: 'pattern-solid.png' }
+            ];
+
+            return (
+                <div className="r3f-configurator-layout">
+                    <div className="r3f-sidebar left">
+                        <div className="r3f-group" style={{ marginBottom: '10px' }}>
+                            <h4 className="r3f-section-title">COLOUR</h4>
+                            <SwatchCarousel 
+                                items={textures} 
+                                selectedValue={texture} 
+                                onSelect={(val) => { setTexture(val); setColor('#ffffff'); }} 
+                            />
+                        </div>
+                        
+                        <div className="r3f-group" style={{ marginBottom: '10px' }}>
+                            <h4 className="r3f-section-title">SIZE</h4>
+                            <SwatchCarousel items={sizes} selectedValue={size} onSelect={setSize} />
+                        </div>
+
+                        <div className="r3f-group">
+                            <h4 className="r3f-section-title">MATERIAL</h4>
+                            <SwatchCarousel items={materials} selectedValue={undefined} onSelect={() => {}} />
+                        </div>
+                    </div>
+
+                    <div className="r3f-center">
+                        <Canvas 
+                            shadows 
+                            camera={{ position: [0, 8, 2], fov: 45 }}
+                            gl={{ antialias: true }}
+                            dpr={[1, 2]}
+                        >
+                            <color attach="background" args={['#1a1a1a']} />
+                            <ambientLight intensity={0.5} />
+                            <Environment preset="city" />
+                            <directionalLight position={[5, 10, 5]} intensity={1} castShadow shadow-mapSize={[1024, 1024]} />
+                            <LivingRoom rugColor={color} rugSize={size} rugShape={shape} textureUrl={texture} />
+                            <OrbitControls 
+                                makeDefault 
+                                enablePan={false} 
+                                maxPolarAngle={Math.PI / 2.5} 
+                                minDistance={3}
+                                maxDistance={12}
+                                target={[0, 0, 0]}
+                            />
+                        </Canvas>
+                    </div>
+
+                    <div className="r3f-sidebar right">
+                        <div className="r3f-group" style={{ marginBottom: '10px' }}>
+                            <h4 className="r3f-section-title">SHAPE</h4>
+                            <SwatchCarousel items={shapes} selectedValue={shape} onSelect={setShape} />
+                        </div>
+
+                        <div className="r3f-group" style={{ marginBottom: '10px' }}>
+                            <h4 className="r3f-section-title">WEAVING TECHNIQUES</h4>
+                            <SwatchCarousel items={weaves} selectedValue={undefined} onSelect={() => {}} />
+                        </div>
+
+                        <div className="r3f-group">
+                            <h4 className="r3f-section-title">PATTERN</h4>
+                            <SwatchCarousel items={patterns} selectedValue={undefined} onSelect={() => {}} />
+                        </div>
+                    </div>
+                </div>
+            );
+        }
+
+        const rootElement = document.getElementById('r3f-configurator-root');
+        if (rootElement) {
+            const root = createRoot(rootElement);
+            root.render(<Configurator />);
+        }
+    </script>
+</body>
+</html>
